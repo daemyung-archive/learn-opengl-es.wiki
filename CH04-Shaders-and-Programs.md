@@ -34,7 +34,7 @@ shader를 이용해 랜더링을 하기 위해서는 *shader object* 와 *progra
 
 # Creating and Compiling a Shader
 
-### Shader object로 작업하기 위한 첫번째 단계: 셰이더 “생성”하기
+## Shader object로 작업하기 위한 첫번째 단계: 셰이더 “생성”하기
 
 Type을 가지고 새로운 vertex shader 또는 fragment shader를 생성할 수 있다. 
 
@@ -56,7 +56,7 @@ void glDeleteShader(GLuint shader)
 shader: 삭제할 쉐이더의 identifier
 ```
 
-### 두번째 단계: 생성한 후, shader에 source code 제공하기
+## 두번째 단계: 생성한 후, shader에 source code 제공하기
 
 ```cpp
 void glShaderSource(
@@ -74,7 +74,7 @@ string: C에는 문자열이라는 타입이 없기 때문에, 이를 const char
 length: 각 문자열의 길이를 담고있는 배열
 ```
 
-### 세번째 단계: 쉐이더에 소스를 특정해 준 뒤, 컴파일 진행.
+## 세번째 단계: 쉐이더에 소스를 특정해 준 뒤, 컴파일 진행.
 
 ```cpp
 void glCompileShader(GLuint shader)
@@ -114,7 +114,7 @@ infoLog:
 
 Program object는 container object이다. 이 의미는 shader object들을 부착하고, 최종 실행 프로그램을 링크한다는 의미.
 
-### 첫번째 단계: program object 생성.
+## 첫번째 단계: program object 생성.
 
 Program object생성 함수: 
 
@@ -138,7 +138,7 @@ void glDeleteProgram(GLuint program)
 program: 삭제하기 위한 program obj handle
 ```
 
-### 두번째 단계: program object에 shader 부착하기
+## 두번째 단계: program object에 shader 부착하기
 
 부착 함수: 모든 program object에 vertex shader object, fragment shader object가 각각 1개만 연결되는 조건만 만족하면 shader는 compile여부, source code 존재 여부와 별개로 부착 가능하다.
 
@@ -158,7 +158,7 @@ program : program obj handle
 shader : program obj에 부착하기 위한 shader obj handle
 ```
 
-### 세번째 단계: shader에 program 링크 및 오류 체크
+## 세번째 단계: shader에 program 링크 및 오류 체크
 
 링크 함수:
 
@@ -247,7 +247,7 @@ program : 유효성 검사를 진행할 program obj의 handle
 
 (이 함수는 디버깅 목적으로만 사용할 수도 있으나, 느린 작업이어서 모든 렌더링 작업에 사용할 필요는 없다. 또한 해당 함수는 응용 프로그램이 성공적으로 렌더링되면 사용하지 않아도 된다.)
 
-### 네번째 단계: Program object 활성화
+## 네번째 단계: Program object 활성화
 
 활성화 함수:
 
@@ -317,7 +317,7 @@ default uniform block의 uniform들의 값을 초기화 하기 위해서 다음�
 
 </aside>
 
-### 첫번째 단계: program obect안의 uniform 갯수 알아내기
+## 첫번째 단계: program obect안의 uniform 갯수 알아내기
 
 먼저 program object안의 활성상태인 **uniform의 총 갯수**를 알아내려면 `glGetProgramiv` 함수를 `GL_ACTIVE_UNIFORMS` 파라미터를 넣어 호출하면 된다. 그 목록들은 program object의 셰이더 코드에 존재하는 named uniform blocks, default block uniforms안의 활성화된 uniform들의 갯수이다. **활성화된 uniform**이라는 개념이 많이 언급되는데, 이것은 **program에 의해 실제로 쓰이는가의 유무를 나타내는 개념**이다. 즉, shader code에 선언만 해놓고 사용해지 않는다면 활성화된 uniform이 아닌것이다(링커가 optimize를 통해 변수를 날려버린다). 
 
@@ -332,7 +332,7 @@ params : 해당 함수의 결과가 담긴 integer storage 위치를 가리키�
 
 또한, 나중에 uniform의 location을 알기 위해 **uniform 변수들의 이름**을 알아야 한다(optional). 이름을 알아내기 전 program object안의 uniform 변수들의 이름중 가장 큰 이름의 길이를 `glGetProgramiv` 함수에 `GL_ACTIVE_UNIFORM_MAX_LENGTH` 파라미터를 넣어 호출해 알아낼 수 있다.
 
-### 두번째 단계(optional): 이름*, type*, array유무*를 알아내기.
+## 두번째 단계(optional): 이름*, type*, array유무*를 알아내기.
 
 일단 이렇게 활성화된 uniform 변수들의 갯수와 이름의 최대 길이값을 알아 내었으면 해당 uniform 각각의 보다 세부적인 속성값들에 대해 알아낼 수 있다. 이때 사용하는 함수가 `glGetActiveUniform`, `glGetActiveUniformsiv` 함수들이다.
 
@@ -395,7 +395,7 @@ params: uniform indices의 각 uniform에 해당하는 pname으로 지정된 결
 
 `glGetActiveUniform` 을 사용하면 uniform 변수의 거의 모든 속성들을 알아낼 수 있다. name, type, size를 알 수 있다. 이때 size가 1보다 크다면 array형 자료형이란 의미이다.
 
-### 세번째 단계: uniform location값 알아내기
+## 세번째 단계: uniform location값 알아내기
 
 uniform name을 `glGetUniformLocation` 함수에 인자로 넣어 통해 uniform location값을 알아낼 수 있다. uniform location값은 program object안의 uniform이 위치하고 있는곳을 식별하기 위한 id라고 생각하면 된다(named uniform block안의 uniform들은 location 값을 부여받지 않는다는 것에 유의하자). uniform location은 uniform의 value를 loading하는 `glUniform1f` 함수에 인자로 쓰인다.
 
@@ -571,7 +571,7 @@ shader compiler에서 사용하는 리소스를 해제할 수 있다는 힌트�
 - 이후 다시 사용할 수 있도록 파일 시스템에 저장할 수 있으므로 온라인 컴파일 비용을 피할 수 있어서 유용하다.
 - 구현 과정에서 shader 소스 코드를 배포할 필요가 없도록 하기 위해 사용할 수도 있다.
 
-### Load 함수:
+## Load 함수:
 
 ```c
 void glGetProgramBinary(GLuint program, GLsizei bufSize, GLsizei *length, GLenum binaryFormat, GLvoid *binary)
@@ -583,7 +583,7 @@ binaryFormat : 벤더별 binary 형식 토큰
 binary : shader 컴파일러에서 생성된 binary 데이터에 대한 포인터.
 ```
 
-### Save 함수:
+## Save 함수:
 
 ```c
 void glProgramBinary(GLuint program, GLenum binaryFormat, const GLvoid *binary, GLsizei length)
