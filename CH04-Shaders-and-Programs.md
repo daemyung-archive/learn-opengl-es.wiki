@@ -487,7 +487,7 @@ x, y, z, w : 업데이트된 uniform 값
 value : count elements의 배열에 대한 포인터
 ```
 
-uniform에 값들을 로딩하는 function들은 대부분 자기 설명적이다. glGetActiveUnifom 함수가 return한 **type** 에 따라 호출되어야 하는 함수가 결정된다. 예컨대 type이 `GL_FLOAT_VEC4` 이라면 `glUniform4f`나 `glUniform4fv` 함수가 호출되어야 한다. 또는 셰이터 코드에서 선언한 uniform이 `mat3` 이라면 `glUniformMatrix3fv`을 사용하면 된다. **size가** 1보다 크다면 array형태를 초기화 할 수 있는glUniform4f**v** 함수를 호출하여 편리하게 array값들을 한번에 load할수 있다. 만약 uniform이 array가 아니라면 glUniform4f와 glUniform4fv 함수 중 아무것이나 사용할 수 있을것이다.
+Uniform에 값들을 로딩하는 function들은 대부분 자기 설명적이다. glGetActiveUnifom 함수가 return한 **type** 에 따라 호출되어야 하는 함수가 결정된다. 예컨대 type이 `GL_FLOAT_VEC4` 이라면 `glUniform4f`나 `glUniform4fv` 함수가 호출되어야 한다. 또는 셰이터 코드에서 선언한 uniform이 `mat3` 이라면 `glUniformMatrix3fv`을 사용하면 된다. **size가** 1보다 크다면 array형태를 초기화 할 수 있는glUniform4f**v** 함수를 호출하여 편리하게 array값들을 한번에 load할수 있다. 만약 uniform이 array가 아니라면 glUniform4f와 glUniform4fv 함수 중 아무것이나 사용할 수 있을것이다.
 
 한가지 주목할 점은 glUniform* 함수들은 program object를 파라미터로 넣지 않는다는 것인데, 그 이유는 glUniform*함수는 glUseProgram함수 call을 통해 현재 bounding되어있는 program에 항시 적용되기 때문이다. uniform 변수 값들은 program object에 보관되어 있다. 한번 uniform을 program object에 할당한다면 그 값은 다른 program object가 active한 상태가 되더라도 그대로 program object에 남아있다. 한마디로 uniform 값들은 *program object에 local 범위이다*.
 
@@ -521,10 +521,10 @@ for (index = 0; index < numUniforms; index++) {
         // call glUniform2f(location, 0.1f, 0.2f)
         break;
     case GL_FLOAT_VEC3:
-        // call glUniform2f(location, 0.1f, 0.2f, 0.3f)
+        // call glUniform3f(location, 0.1f, 0.2f, 0.3f)
         break;
     case GL_FLOAT_VEC4:
-        // call glUniform2f(location, 0.1f, 0.2f, 0.3f, 0.4f)
+        // call glUniform4f(location, 0.1f, 0.2f, 0.3f, 0.4f)
         break;
     case GL_INT:
         // call glUniform1i(location, 1)
