@@ -1,4 +1,4 @@
-# CH 04. Shaders and Programs[수정본]
+# CH 04. Shaders and Programs
 
 Created: 2023년 8월 16일 오전 11:46
 
