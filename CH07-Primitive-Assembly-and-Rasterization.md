@@ -36,8 +36,9 @@
 
 OpenGL ES 3.0 에서 지원하는 triangle primitives 는 
 `GL_TRIANGLES`, `GL_TRIANGLES_STRIP`, `GLTRIANGLE_FAN` 세 가지 입니다.
+<img width="452" alt="스크린샷 2023-08-31 오후 8 55 51" src="https://github.com/daemyung/learn-opengl-es/assets/99255566/929818fd-fee6-4a74-aec4-c4d794bb7e74">
 
-![스크린샷 2023-08-31 오후 8.55.51.png](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-08-31_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_8.55.51.png)
+
 
 `GL_TRIANGLES` 는 각각의 개별적인 삼각형을 그립니다.
 위의 예시에서는 (v_0, v_1, v_2) 와, (v_3, v_4, v_5) 로 지정된 두개의 삼각형이 그려집니다.
@@ -54,8 +55,7 @@ OpenGL ES 3.0 에서 지원하는 triangle primitives 는
 ### Line
 
 OpenGL ES 에서 지원하는 line primitives 는 `GL_LINES`, `GL_LINE_STRIP`, `GL_LINE_LOOP` 입니다.
-
-![스크린샷 2023-09-02 오후 3.40.53.png](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-09-02_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_3.40.53.png)
+<img width="478" alt="스크린샷 2023-09-02 오후 3 40 53" src="https://github.com/daemyung/learn-opengl-es/assets/99255566/f258ded3-5c99-4c09-a17d-2ab9b573075b">
 
 `GL_LINES` 는 연결되지 않은 선분들을 그립니다.
 위의 예제에선 (v_0, v_1), (v_2, v_3), (v_4, v_5) 새 개의 개별 선이 그려집니다.
@@ -83,12 +83,11 @@ OpenGL ES 에서 지원하는 포인트 스프라이트는 `GL_POINTS` 입니다
 
 - Point Sprites 예제
     
-    ![스크린샷 2023-09-02 오후 4.00.45.png](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-09-02_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_4.00.45.png)
-    
-    ![스크린샷 2023-09-02 오후 4.00.58.png](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-09-02_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_4.00.58.png)
-    
-    ![스크린샷 2023-09-02 오후 4.01.07.png](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-09-02_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_4.01.07.png)
-    
+<img width="263" alt="스크린샷 2023-09-02 오후 4 00 45" src="https://github.com/daemyung/learn-opengl-es/assets/99255566/7c6ed4ea-31c3-4514-86b4-58a35675257e">
+<img width="395" alt="스크린샷 2023-09-02 오후 4 00 58" src="https://github.com/daemyung/learn-opengl-es/assets/99255566/8919f8aa-310f-467f-a657-e12f6eefcb6c">
+<img width="327" alt="스크린샷 2023-09-02 오후 4 01 07" src="https://github.com/daemyung/learn-opengl-es/assets/99255566/cd56f14b-8ffa-4e39-b3f8-03bdf12fb941">
+
+   
 
 지정된 각 `Vertex` 에 대해서 포인트 스프라이트가 그려집니다.
 포인트 스프라이트는 일반적으로 파티클 효과를 quad(사변형) 대신 점으로 그려 랜더링의 효율을 높이는데 사용됩니다.
@@ -112,8 +111,8 @@ glGetFloatv ( GL_ALIASED_POINT_SIZE_RANGE, pointSizeRange );
 ##주의점 
 
 기본적으로 OpenGL ES 3.0은 창 원점(0, 0)을 (left, bottom) 영역으로 설명합니다. but 포인트 스프라이트의 경우 포인트 좌표 원점은 (left, top)입니다.
+![Untitled](https://github.com/daemyung/learn-opengl-es/assets/99255566/b003d214-b588-4fa3-9107-06bf62547aa4)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled.png)
 
 `gl_PointCoord`는 렌더링되는 기본 요소가 포인트 스프라이트인 경우 프래그먼트 셰이더 내부에서만 사용할 수 있는 내장 변수입니다. 
 
@@ -181,8 +180,8 @@ indices: specifies a pointer to location where element indices are stored
 ```
 
 glDrawArrays는 당신이 구성하는 점들(element indices)이 순서대로 놓여있을때, 그리고 기하체의 점들이 공유되어지지 않을때 유용합니다. 하지만 게임이나 3D  application에서 사용되는 일반적인 물체들은 순서대로 정의되어 있지 않은 triangle meshes로 정의되며, 보통 점들 역시 공유되어집니다.
+![Untitled 1](https://github.com/daemyung/learn-opengl-es/assets/99255566/0226daab-733c-492b-aab4-8c34157fb226)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%201.png)
 
 7-4 Figure의 정육면체를 고려해 봅시다. 만약 우리가 glDrawArrays 함수를 통해 이 정육면체를 그린다면, 코드는 다음과 같을것입니다.
 
@@ -267,8 +266,8 @@ glDisable ( GL_PRIMITIVE_RESTART_FIXED_INDEX )
 
 <aside>
 💡 i는 primitive의 번호이다. 예컨대 GL_TRIANGLE_STRIP이라면, 첫번째 primitive (i1)의 provoking vertex는 위 표의 규칙에 따라 3, i(2)→4, i(3)→5이다.
+![1112](https://github.com/daemyung/learn-opengl-es/assets/99255566/870ab39a-6cd2-4f9c-850d-be5beb4dd392)
 
-![1112.png](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/1112.png)
 
 </aside>
 
@@ -367,8 +366,8 @@ glDrawElementsInstanced(GL_TRIANGLES, userData->numIndices,
 	GL_UNSIGNED_INT,
 	(const void *) NULL, NUM_INSTANCES);
 ```
+![Untitled 2](https://github.com/daemyung/learn-opengl-es/assets/99255566/8f14d810-feef-4d2e-989e-adc9544f2bfa)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%202.png)
 
 ## Performance Tips
 
@@ -380,8 +379,8 @@ Application은 glDrawElements와 glDrawElementsInstanced 함수들이 최대한 
 
 <aside>
 💡 winding order: 시계방향, 반시계 방향을 의미
+![Untitled 3](https://github.com/daemyung/learn-opengl-es/assets/99255566/7deb5b5b-a724-47b0-b9a6-945a06857285)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%203.png)
 
 </aside>
 
@@ -395,8 +394,8 @@ Application은 glDrawElements와 glDrawElementsInstanced 함수들이 최대한 
  
 
 다음 7-5 Figure는 각 케이스들을 나타냅니다.
+![Untitled 4](https://github.com/daemyung/learn-opengl-es/assets/99255566/d6ba989a-bcda-40ce-96f4-4c38ca2a58cc)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%204.png)
 
 7-5의 opposite vertex order를 가지고 있는 triangle strips들의 element indices들은 각각 (0,1,2,3), (8,9,10,11)입니다. glDrawElements*호출을 통해서 하나의 함수로 2개의 strip들을 이어지게 그리려면 (0, 1, 2, 3, **3**, **8**, 8, 9, 10, 11)이 될 것입니다. 이 새로운 element index는 다음 삼각형들을 만들어지게 할 것입니다: (0, 1, 2), (2, 1, 3), **(2, 3, 3),(3, 3, 8), (3, 8, 8), (8, 8, 9),** (8, 9, 10), (10, 9, 11). boldface 삼각형들이 degenerate triangles입니다. element index안의 boldface는 합쳐진 element index list를 위해 새롭게 추가된 indices들 입니다.
 
@@ -417,14 +416,15 @@ Figure 7-6은 primitive assembly단계를 보여줍니다.
 기본 유형과 정점 인덱스는 렌더링될 개별 기본 요소를 결정합니다. 각 개별 primitive(삼각형, 선 및 점)와 해당 정점에 대해 primitive assembly 단계는 그림 7-6에 표시된 작업을 수행합니다.
 
 OpenGL ES에서 primitives 가 래스터화되는 방법을 논의하기 전에 OpenGL ES 3.0에서 사용되는 다양한 좌표계를 이해해야 합니다. 이는 OpenGL ES 3.0 파이프라인의 다양한 단계를 거치면서 정점 좌표에 어떤 일이 발생하는지 잘 이해하는 데 필요합니다.
+![Untitled 5](https://github.com/daemyung/learn-opengl-es/assets/99255566/094ae49a-7542-4b59-8157-2dfde9a79897)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%205.png)
 
 ### **Coordinate Systems**
 
 Figure 7-7은 정점이 정점 셰이더와 primitive assembly 단계를 거치는 동안의 좌표계를 보여줍니다. 정점은 객체 또는 로컬 좌표 공간에서 OpenGL ES에 입력됩니다. 이는 객체가 모델링되고 저장될 가능성이 가장 높은 좌표 공간입니다. 정점 셰이더가 실행된 후 정점 위치는 클립 좌표 공간에 있는 것으로 간주됩니다. 정점 위치를 로컬 좌표계(즉, 개체 좌표)에서 클립 좌표로 변환하는 작업은 정점 셰이더에 정의된 적절한 유니폼에서 이 변환을 수행하는 적절한 행렬을 로드하여 수행됩니다.
+![Untitled 6](https://github.com/daemyung/learn-opengl-es/assets/99255566/7c2fa5da-9809-434c-bb23-d8c854a93be4)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%206.png)
+
 
 Chapter 8, “Vertex Shaders,”에서는 정점 위치를 객체에서 클립 좌표로 변환하는 방법과 정점 셰이더에 적절한 행렬을 로드하여 이 변환을 수행하는 방법을 설명합니다.
 
@@ -433,8 +433,8 @@ Chapter 8, “Vertex Shaders,”에서는 정점 위치를 객체에서 클립 �
 cf) clipping 사전적의미로는 ‘가위로 자르다 베다’ 라는 뜻이 있습니다.
 
 (Direcr3D 왼손 좌표계 opengl, opengles는 오른손 좌표계를 사용하는 것으로 알고있음) 그림은 왼손좌표계인것으로 보이는데 제가 틀린건지 더블체크 부탁드립니다:D
+![Untitled 7](https://github.com/daemyung/learn-opengl-es/assets/99255566/37f49c1d-3195-43fd-8132-7e5612d49e64)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%207.png)
 
 보이는 공간 이외의 연산을 방지하기위해 primitives는 클립 공간에 clip 됩니다. 
 
@@ -467,8 +467,8 @@ Figure 7-8에 표시된 대로 클립 볼륨은 근거리 및 원거리 클립 �
 **Note** 
 
 클리핑 작업(특히 선과 삼각형의 경우)을 하드웨어에서 수행하려면 비용이 많이 들 수 있습니다. 기본 요소는 표시된 것처럼 보기 볼륨의 6개 클립 평면에 대해 잘려야 합니다. Figure 7-8에서. 근거리 평면과 원거리 평면 외부에 부분적으로 있는 프리미티브는 클리핑 작업을 거칩니다. 그러나 부분적으로 x 및 y 평면 외부에 있는 기본 요소는 반드시 잘라낼 필요가 없습니다. `glViewport`로 지정된 뷰포트의 크기보다 큰 뷰포트로 렌더링하면 x 및 y 평면의 클리핑이 가위 작업이 됩니다. 가위질은 GPU에 의해 매우 효율적으로 구현됩니다. 이 더 큰 뷰포트 영역을 보호 대역 영역이라고 합니다. OpenGL ES는 애플리케이션이 보호 대역 영역을 지정하는 것을 허용하지 않지만 대부분(전부는 아니지만) OpenGL ES 구현은 보호 대역을 구현합니다.
+![Untitled 8](https://github.com/daemyung/learn-opengl-es/assets/99255566/2c109bc1-26cc-48cf-a85d-1ffdf28054f2)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%208.png)
 
 ### **Perspective Division**
 
@@ -477,8 +477,8 @@ cf)orthogonal projection
 원근 분할은 클립 좌표(xc, yc, zc, wc)로 지정된 점을 가져와 화면이나 뷰포트에 투영합니다. 이 투영은 (xc, yc, zc) 좌표를 wc로 나누어 수행됩니다. (xc /wc), (yc /wc) 및 (zc /wc)를 수행한 후 정규화된 장치 좌표(xd, yd, zd)를 얻습니다. 이는 [-1.0 ... 1.0] 범위에 있으므로 **normalized device coordinates(NDC)**라고 합니다. 정규화된(xd, yd) 좌표는 뷰포트 크기에 따라 실제 화면(또는 창) 좌표로 변환됩니다. 정규화된(zd) 좌표는 `glDepthRangef`에 지정된 근거리 및 원거리 깊이 값을 사용하여 화면 z 값으로 변환됩니다. 이러한 변환은 뷰포트 변환 단계에서 수행됩니다.
 
 ****
+![Untitled 9](https://github.com/daemyung/learn-opengl-es/assets/99255566/e28dab39-ddcf-46eb-b84a-8a39017d4012)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%209.png)
 
 ### **Viewport Transformation**
 
@@ -495,8 +495,8 @@ w, h specifies the width and height of viewport in pixels; these values must be 
 **f,n*은 far plane과 near plane (max depth, min depth)
 
 NDC(xd, yd, zd)에서 window coordinate(xw, yw, zw)로의 변환은 다음 변환을 통해 제공됩니다.
+![Untitled 10](https://github.com/daemyung/learn-opengl-es/assets/99255566/2706673b-dac3-4514-81cc-be916aa821c5)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%2010.png)
 
 변환 ox = x + w/2 및 oy = y + h/2에서 n과 f는 원하는 깊이 범위를 나타냅니다.
 
@@ -515,8 +515,8 @@ void glDepthRangef(GLclampf n, GLclampf f)
 초기(또는 기본) 뷰포트 상태는 OpenGL ES가 렌더링을 수행하는 응용 프로그램에서 생성된 창의 w=너비, h = 높이로 설정됩니다. 이 창은 `eglCreateWindowSurface`에 지정된 `EGLNativeWindowType win` 인수에 의해 제공됩니다.
 
 ## **Rasterization**
+![IMG_0649](https://github.com/daemyung/learn-opengl-es/assets/99255566/ed5e018a-58e8-4e67-a759-60a439e6f8e1)
 
-![사진 7-9](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/IMG_0649.jpeg)
 
 사진 7-9
 
@@ -530,8 +530,8 @@ void glDepthRangef(GLclampf n, GLclampf f)
 삼각형이 레지스터되기 전에 우리는 앞면을 볼 건지, 뒷면을 볼 것인지 결정해야 할 필요가 있습니다. Culling 연산은 보는 쪽으로부터 등지는 삼각형을 삭제합니다. 삼각형이 앞면인지 뒷면인지를 결정하는 것은 삼각형의 방향을 알 필요가 있습니다.
 
 삼각형의 방향은 첫 번째 정점에서 시작하여 두 번째와 세 번째 정점을 지나 첫 번째 정점에서 끝나는 경로의 감김 순서를 지정합니다. 사진 7-10은 시계방향으로 감긴 삼각형과 반시계방향으로 감긴 삼각형의 예시를 보여줍니다.
+![IMG_0647](https://github.com/daemyung/learn-opengl-es/assets/99255566/243da752-f014-4328-bac4-17bb75313a16)
 
-![사진 7-10](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/IMG_0647.jpeg)
 
 사진 7-10
 
@@ -565,8 +565,8 @@ cap: GL_CULL_FACE 로 설정, 초기엔 culling이 비활성화
  서로 겹치는 두 개의 다각형을 그리는 경우를 생각해 보면, Figure 7-11에 표시된 것처럼 아티팩트가 나타날 가능성이 높습니다. Z-파이팅 아티팩트라고 하는 이러한 아티팩트는 삼각형 래스터화의 제한된 정밀도로 인해 발생합니다. 이는 perfragment로 생성된 깊이 값의 정밀도에 영향을 미쳐 아티팩트를 초래할 수 있습니다. 삼각형 래스터화에 사용되는 매개변수의 제한된 정밀도와 perfragment로 생성된 깊이 값은 점점 더 좋아질 것이지만 완전히 해결되지는 않습니다.
 
 (이론적으로는 겹쳤으면 깔끔하게 나와야하지만, 작은 삼각형들의 집합이므로 그림에서 보이는 것과 같이 artifact가 형성될 수 있다.) polygon offset은 이를 없애기 위한 방법론이다.
+![Untitled 11](https://github.com/daemyung/learn-opengl-es/assets/99255566/80b6fe3b-293e-4e90-a16c-ade574b37b0e)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%2011.png)
 
 Figure 7-11은 그려지는 두 개의 동일 평면상의 다각형을 보여줍니다. 다각형 오프셋 없이 두 개의 동일 평면상의 다각형을 그리는 코드는 다음과 같습니다.
 
@@ -597,8 +597,8 @@ void glPolygonOffset(GLfloat factor, GLfloat units)
 
 depth offset = *m * factor* + *r * units
 *****
+![Untitled 12](https://github.com/daemyung/learn-opengl-es/assets/99255566/89f5224e-e99e-42c1-b4b8-466ffd3ee91f)
 
-![Untitled](7%E1%84%8C%E1%85%A1%E1%86%BC%20Primitive%20Assembly%20and%20Rasterization%2051ed6b3819f9480cbe6279fff534847a/Untitled%2012.png)
 
 *m* 은 또한 ** max {|*∂z*/*∂x*|, |*∂z/∂y|*} 로 계산 가능합니다.
 
