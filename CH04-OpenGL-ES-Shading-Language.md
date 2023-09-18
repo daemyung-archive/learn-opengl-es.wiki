@@ -85,7 +85,7 @@ ivec2 vOffset;          // 정수 기반 2-튜플 벡터
      여러 스칼라 인수가 제공된 경우, 인수로 들어온 스칼라 컴포넌트 수(== 스칼라 값의 개수)가 벡터의 컴포넌트 수만큼 많아야함
       ![Untitled](https://github.com/daemyung/learn-opengl-es/assets/43023361/d9bc11c2-d08e-41ab-a9be-815953c7f6ba)
 
-- 행렬(매트릭스)의 경우 유연하게 구성할 수 있따(flexible하다)
+- 행렬(매트릭스)의 경우 유연하게 구성할 수 있다(flexible하다)
 
   - 행렬을 구성하는 기본 규칙
 
@@ -100,8 +100,9 @@ ivec2 vOffset;          // 정수 기반 2-튜플 벡터
   - 행렬을 초기화 하기에 충분한 인자들만 있다면, 스칼라와 벡터의 조합들로 행렬을 구성할 수 있다.
 
   - 인자가 들어오면 열(column)부터 채운다
+    
+    ![Untitled 1](https://github.com/daemyung/learn-opengl-es/assets/43023361/01477198-2a2b-4fab-8fcd-b193709a29c0)
 
-    ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%201.png)
 
 ## 벡터와 행렬 컴포넌트
 
@@ -117,7 +118,9 @@ ivec2 vOffset;          // 정수 기반 2-튜플 벡터
 
     - 예시!
 
-      ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%202.png)
+      
+     ![Untitled 2](https://github.com/daemyung/learn-opengl-es/assets/43023361/0e233c22-3264-4b00-9426-0a2211247626)
+
 
 - 배열첨자 “[]” 사용
 
@@ -129,13 +132,16 @@ ivec2 vOffset;          // 정수 기반 2-튜플 벡터
 
   - 예시!
 
-    ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%203.png)
+    
+     ![Untitled 3](https://github.com/daemyung/learn-opengl-es/assets/43023361/e9c8a4dd-9ec4-49fb-bc02-7fc41eefc448)
+
 
 ## 상수 Constants
 
 상수는 기본 타입은 다 상수 변수로 선언 가능합니다. 상수 변수는 셰이더 안에서 값이 바뀌지 않는 변수입니다. 상수를 선언하려면 const한정자를 추가하면 됩니다. 상수 변수는 선언시 초기화 해야합니다!
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%204.png)
+![Untitled 4](https://github.com/daemyung/learn-opengl-es/assets/43023361/bab0889f-cfca-4614-9ffa-e3b250d4f7c0)
+
 
 C나 C++와 마찬가지로 읽기전용이며 소스 내에서 수정할 수 없습니다.
 
@@ -143,33 +149,39 @@ C나 C++와 마찬가지로 읽기전용이며 소스 내에서 수정할 수 �
 
 기본 타입 외에도 C와 마찬가지로 변수들을 구조체로 만들 수 있습니다. 
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%205.png)
+![Untitled 5](https://github.com/daemyung/learn-opengl-es/assets/43023361/ea16f327-0a37-4a1c-9fed-8de6255513c2)
+
 
 `fogStruct`라는 구조체와 `fogVar`라는 새 변수를 생성합니다. 구조체는 생성자를 사용하여 초기화 할 수 있습니다. 새 구조체가 정의되면 해당 구조체와 같은 이름으로 새 구조체 생성자도 정의됩니다. 구조체의 유형과 생성자는 일대일로 대응되어야합니다.
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%206.png)
+![Untitled 6](https://github.com/daemyung/learn-opengl-es/assets/43023361/85c69471-c5d9-4838-b271-1b26896c7e8d)
+
 
 구조체의 요소에 접근 하는 방법은 c와 동일합니다.
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%207.png)
+![Untitled 7](https://github.com/daemyung/learn-opengl-es/assets/43023361/104dbcdb-dd7b-4d3e-9783-e73545e814d2)
+
 
 ## 배열
 
 C와 매우 유사합니다. index 0부터 시작합니다.
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%208.png)
+![Untitled 8](https://github.com/daemyung/learn-opengl-es/assets/43023361/0ad2c02a-1f04-4dbc-b8d4-2d760c1460ff)
+
 
 초기화 하기:
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%209.png)
+![Untitled 9](https://github.com/daemyung/learn-opengl-es/assets/43023361/af0ad6a9-303b-4478-813b-02abb43f4618)
+
 
 배열 생성자에 크기를 제공하는 것은 선택 사항입니다. 배열 생성자의 인자 수는 배열의 크기와 같아야 합니다.
 
 ## 연산자
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2010.png)
+![Untitled 10](https://github.com/daemyung/learn-opengl-es/assets/43023361/a90283b2-6031-4932-af91-8a9a90029ae8)
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2011.png)
+![Untitled 11](https://github.com/daemyung/learn-opengl-es/assets/43023361/704d340b-8bb1-4ce6-b55e-aaa6f953216c)
+
 
 - 거의 다 C랑 똑같이 동작합니다.
 
@@ -177,7 +189,9 @@ C와 매우 유사합니다. index 0부터 시작합니다.
 
 - 곱하기는  float, vector, matrix의 조합들간에만 연산이 가능합니다.
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2012.png)
+  
+    ![Untitled 12](https://github.com/daemyung/learn-opengl-es/assets/43023361/ac4bff40-ed11-47c4-80d7-704ee88cdee0)
+
 
 - 비교 연산자는 ==와 !=(<, <=, >, >=)를 제외하고는 스칼라 값에만 사용할 수 있습니다.
 
@@ -199,7 +213,7 @@ C와 매우 유사합니다. index 0부터 시작합니다.
 
 - 빌트인 함수 지원
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2013.png)
+![Untitled 13](https://github.com/daemyung/learn-opengl-es/assets/43023361/121e7bf9-1344-4664-b3e6-268ea8f03992)
 
 - 엄청 많다고 한다
 
@@ -207,7 +221,8 @@ C와 매우 유사합니다. index 0부터 시작합니다.
 
 OpenGL ES Shading언어의 control flow syntax는 C 언어와 비슷합니다. 간단한 if-then-else 구문은 C와 같은 다음과 같은 형태로 작성 가능합니다.
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2014.png)
+![Untitled 14](https://github.com/daemyung/learn-opengl-es/assets/43023361/ab1735fe-ad0b-41f7-8da7-b08efb8c72aa)
+
 
 조건문(conditional statement) 안에 있는 표현식은 반드시 boolean value이어야만 합니다. 즉, boolean value 또는 boolean value를 도출하는 표현식(예컨대 비교 연산자)을 사용해야 한다는 뜻입니다. 이것이 OpenGL ES Shading 언어에서 조건문이 표현되는 방식의 기저에 깔려있는 개념입니다.
 
@@ -227,7 +242,9 @@ OpenGL ES Shading Language에서의 변수 타입 제어자 중 하나는 unifor
 
 - 통상적으로, Vertex shader와 fragment shader들에 동시에 사용되면서 변하지 않는 변수가 있다면 uniform으로 선언합니다.
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2015.png)
+  
+    ![Untitled 15](https://github.com/daemyung/learn-opengl-es/assets/43023361/f21eb8d4-1749-4771-85dc-eccb920477ec)
+
 
 - compile-time에 값이 정해지는 상수들은 성능상의 이유로 constant로 지정되면 좋습니다.
 
@@ -242,7 +259,7 @@ OpenGL ES Shading Language에서의 변수 타입 제어자 중 하나는 unifor
 - 위치, 노말, 텍스처 좌표 색상등의 데이터 저장함
 - 각 버텍스의 데이터를 나타냄
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2016.png)
+![Untitled 16](https://github.com/daemyung/learn-opengl-es/assets/43023361/77f28b0d-8830-4e9a-ae51-3031a4887e16)
 
 - layout 한정자는 vertex attribute의 인덱스를 지정할 때 사용 (선택사항이며 안 하면 링커에서 자동할당)
 
@@ -264,7 +281,9 @@ OpenGL ES Shading Language에서의 변수 타입 제어자 중 하나는 unifor
 
 - 예제
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2017.png)
+  
+    ![Untitled 17](https://github.com/daemyung/learn-opengl-es/assets/43023361/924aaab8-5274-4668-84f9-f071bbfba64d)
+
 
 - 프래그먼트 쉐이더는 1개 이상의 색을 출력할 수 있음
 
@@ -283,7 +302,9 @@ OpenGL ES Shading Language에서의 변수 타입 제어자 중 하나는 unifor
 
   - 예시
 
-    ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2018.png)
+    
+    ![Untitled 18](https://github.com/daemyung/learn-opengl-es/assets/43023361/03995060-5edd-4404-b106-2bb119d15cc3)
+
 
 - Flat Shading
 
@@ -294,8 +315,8 @@ OpenGL ES Shading Language에서의 변수 타입 제어자 중 하나는 unifor
   - 대신 vertex 중에 1개를 provoking vertex로 정하고(primitive유형에 따라 다름. 7장에서 자세히 설명), 이 vertex의 값 primitive의 모든 fragments에 사용함
 
   - 예시
-
-    ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2019.png)
+    
+    ![Untitled 19](https://github.com/daemyung/learn-opengl-es/assets/43023361/b0dc8de7-41e0-4611-bf29-431a1bbb7b90)    
 
 - centroid
 
@@ -308,33 +329,40 @@ OpenGL ES Shading Language에서의 변수 타입 제어자 중 하나는 unifor
     - 안해주면 primitive 가장자리에 아티팩트 발생
 
   - 예시
-
-    ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2020.png)
+    
+     ![Untitled 20](https://github.com/daemyung/learn-opengl-es/assets/43023361/8e5b8c8b-eccf-4d91-9715-da101506c8cb)
+  
 
 ## Preprocessor and Directives
 
 - OpenGL ES Shading Language의 preprocessor는 대부분 C++ preprocessor관습을 따릅니다. Macro정의문, 조건문은 다음 지시자를 이용해서 표현될 수 있습니다.
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2021.png)
+![Untitled 21](https://github.com/daemyung/learn-opengl-es/assets/43023361/c3081989-98b3-42d1-9696-bf9b34037575)
+
 
 - C++에서는 parameter없이 메크로가 define가능하지만 OpenGL ES Shading Language에서는 그렇지 않습니다.
 - 다음 macro들은 미리 정의되어 있습니다.
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2022.png)
+![Untitled 22](https://github.com/daemyung/learn-opengl-es/assets/43023361/b2c9fe26-0c50-48df-bcb7-df0836269eb7)
 
 - #error 지시자는 셰이더가 컴파일 될시 관련된 메세지를 info log에 저장시키면서 에러가 나게 합니다.
 - #pragma 지시자는 특정 구현에 적용될 수 있는 지시들을 표현할때 쓰입니다.
 - #**extension** 지시자는 vendor 또는 vendor들의 그룹이 OpenGL ES Shading 언어를 확장하는 기능이 있을때 해당 기능을 활성화할지 등의 행동양식을 정하는 기능입니다. Vendor들이 OpenGL ES Shading 언어를 확장할 시, 확장 사양을 생성합니다(예컨대, GL_NV_shadow_samplers_cube). 셰이더는 반드시 컴파일러에게 extension들을 사용할것인지, 사용하지 않는다면 어떤 일이 발생할것인지에 대한 행동양식을 알려줘야 합니다. 이것을 #extension 지시자를 통해 지시합니다. 다음은 예시코드입니다.
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2023.png)
+![Untitled 23](https://github.com/daemyung/learn-opengl-es/assets/43023361/a56f1a92-5e49-4379-b88e-9da9a1782133)
+
 
 - 첫번째 인자는 extention의 이름 또는 all이 올수 있습니다. all인경우 모든 extention들에 적용됩니다.
 
   - 구체적 행동 방식
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2024.png)
+  
+     ![Untitled 24](https://github.com/daemyung/learn-opengl-es/assets/43023361/b05123f5-3fcd-4d2d-84e5-010702893cc7)
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2025.png)
+
+  
+     ![Untitled 25](https://github.com/daemyung/learn-opengl-es/assets/43023361/45bbf81c-5cb3-470a-bda0-8465afc3f56b)
+
 
 ## Uniform과 Interpolator Packing
 
@@ -353,11 +381,17 @@ OpenGL ES Shading Language에서의 변수 타입 제어자 중 하나는 unifor
 
 - 구체적인 예시로 다음의 uniform 변수 3개를 packing rule을 적용하지 않았을때와 packing rule을 적용했을때 메모리 상에 어떻게 매핑되는지 살펴보겠습니다.
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2026.png)
+  
+    ![Untitled 26](https://github.com/daemyung/learn-opengl-es/assets/43023361/df562251-a9bc-4c80-afe3-81a89488c23c)
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2027.png)
 
-  ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2028.png)
+    
+    ![Untitled 27](https://github.com/daemyung/learn-opengl-es/assets/43023361/ac8cbb18-b01c-4fec-a364-b36579cd9dc9)
+
+
+  
+    ![Untitled 28](https://github.com/daemyung/learn-opengl-es/assets/43023361/53286be8-9c0c-4850-9daf-b3f4c890d1e4)
+
 
   - packing rule 없다면 상당한 공간이 낭비됩니다(Table 5-6).
   - packing rule을 적용하면 공간이 절약됩니다(Table 5-7). Array f의 경우 packing 후에도 여러 행들에 걸쳐져 있는데, 이는 GPU는 constant store를 index시 vector location index로 index하기 때문입니다.
@@ -424,15 +458,19 @@ precision mediump int;
 
     (figure 5-1. 불변성을 적용하지 않아서 발생한 Z Fighting Artifacts)
 
-    ![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2029.png)
+    
+     
+     ![Untitled 29](https://github.com/daemyung/learn-opengl-es/assets/43023361/368f20c2-1f81-4f0b-94b8-9933972cb4d9)
 
- 
+
 
 - 위치에 불변성을 적용한 동일한 multipass shader
 
 (figure 5-2. 불변성을 이용해 피한 Z Fighting )
 
-![Untitled](5%E1%84%8C%E1%85%A1%E1%86%BC%20OpenGL%20ES%20Shading%20Language%2005eab97aca194769b7ace47c782a9f5b/Untitled%2030.png)
+![Untitled 30](https://github.com/daemyung/learn-opengl-es/assets/43023361/d96aa61a-fe90-40b9-b0d3-78db56bc976a)
+
+
 
 - 불변성의 도입
 
