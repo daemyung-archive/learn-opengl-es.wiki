@@ -2,7 +2,8 @@
 
 이 장에서는 OpenGL ES 3.0 의 Programmable 한 Vertex Pipeline 에 대해 설명합니다.
 
-![스크린샷 2023-09-10 오후 4.56.39.png](8%E1%84%8C%E1%85%A1%E1%86%BC%20Vertex%20Shaders%207ab06ffa90774c82b6d45683b58d8627/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-09-10_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_4.56.39.png)
+<img width="471" alt="1" src="https://github.com/daemyung/learn-opengl-es/assets/43023361/59d5a54b-e293-4883-acf5-064aa44b7b7e">
+
 
 위의 그림은 전체 OpenGL ES 3.0 의 Grapic pipeline 을 설명합니다.
 회색 상자는 프로그래밍이 가능한 단계를 표시합니다.
@@ -17,7 +18,8 @@ Vertex Shader 는 vertex 를 연산하기 위한 범용적인 프로그래밍이
 
 아래는 Vertex Shader 의 입-출력을 표시합니다.
 
-![스크린샷 2023-09-10 오후 5.00.42.png](8%E1%84%8C%E1%85%A1%E1%86%BC%20Vertex%20Shaders%207ab06ffa90774c82b6d45683b58d8627/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-09-10_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_5.00.42.png)
+<img width="456" alt="2" src="https://github.com/daemyung/learn-opengl-es/assets/43023361/70bce3e5-f8da-46ca-9d14-cebdd0d39673">
+
 
 Vertex Shader의 입력은, 
 
@@ -305,7 +307,8 @@ glUniformMatrix4fv(userData->mvpLoc, 1, GL_FALSE,
 
 directional light는 scene안에서 밝혀지고 있는 object로 부터 무한대의 위치에 존재하는 빛입니다. directional light의 예시는 태양입니다. 빛이 무한대의 거리에 위치함으로써, light source로부터의 빛의 방향은 일정합니다. 따라서 Light direction vector는 상수이며 per vertex마다 계산되어질 필요가 없습니다. 다음 그림은 directional light의 빛 방정식 계산을 위해 필요한 용어들을 묘사하는 그림입니다.
 
-![Untitled](8%E1%84%8C%E1%85%A1%E1%86%BC%20Vertex%20Shaders%207ab06ffa90774c82b6d45683b58d8627/Untitled.png)
+![Untitled](https://github.com/daemyung/learn-opengl-es/assets/43023361/404f53a1-cf33-437a-8f85-f1b8bc083d8a)
+
 
 *Peye*는 viewer의 위치이고, *Plight*는 light의 position입니다(Plight . w = 0). *N*은 normal, *H*는 half-plane vector입니다. *Plight.w*=0이기 때문에,  light direction vector는 *Plight.xyz*일 것 입니다. Half-plane vector *H*는 ||*VPlight + VPeye*|| 입니다. light source와 viewer는 무한의 위치에 있으므로, half-plane 벡터 *H*는 ||*Plight.xyz* + (0,0,1)|| 입니다.
 
@@ -385,7 +388,8 @@ vec4 directional_light_color(vec3 normal)
 
 Point light는 특정 위치에서 빛을 모든 방향으로 발산하는 빛입니다. point light는 위치 백터(x, y, z, w) w ≠ 0 에 의해 정의되어 집니다. Point light는 모든 방향에 대해서 동일하게 빛을 내뿜지만, 그 강도는 거리(빛과 물체의 거리)에 의해 감쇄되어 집니다. 이 감쇄효과는 다음 방정식으로 부터 계산되어 집니다:
 
-![Untitled](8%E1%84%8C%E1%85%A1%E1%86%BC%20Vertex%20Shaders%207ab06ffa90774c82b6d45683b58d8627/Untitled%201.png)
+![Untitled 1](https://github.com/daemyung/learn-opengl-es/assets/43023361/c7c19a44-8a1c-45a7-802d-3a1c612b65f7)
+
 
 K0, K1, 그리고 K2는 각각 constant, linear, 2차식 감쇄효과 factor들입니다. 
 
@@ -393,7 +397,8 @@ spotlight(point light)는 위치와 방향이 요소가 있는데, 이 두가지
 
 다음 Figure 8-4는 spotlight를 계산하는 lighting equation에 필요한 용어들을 묘사하고 있습니다. 
 
-![Untitled](8%E1%84%8C%E1%85%A1%E1%86%BC%20Vertex%20Shaders%207ab06ffa90774c82b6d45683b58d8627/Untitled%202.png)
+![Untitled 2](https://github.com/daemyung/learn-opengl-es/assets/43023361/364f0ae2-7cb6-4a18-aa89-1c69a188ae68)
+
 
 방출된 빛의 강도는 spot cutoff 계수에 의해서도 감쇄되어집니다. 이 spot cutoff 계수는 원뿔의 정중앙을 가로지르는 벡터로부터 얼마나 (각도가 벌어진 채) 떨어져 있는가를 나타냅니다. 이 원뿔의 정중앙으로부터 얼마나 떨어져있는지는 VPlight와 spotdirection의 dot product으로 계산되어 집니다. Spot cutoff 계수는 다음과 같이 주어진 스포트라이트 방향에서 1.0입니다. 그리고 만약 그 각도가 spotcutoff angle을 벗어난다면, 0.0까지 기하급수적으로 줄어듭니다.
 
@@ -546,7 +551,8 @@ vec3 cube_map ( vec3 position, vec3 normal )
 
 정점 스키닝의 수학은 다음 방정식으로 제공됩니다.
 
-![Untitled](8%E1%84%8C%E1%85%A1%E1%86%BC%20Vertex%20Shaders%207ab06ffa90774c82b6d45683b58d8627/Untitled%203.png)
+![Untitled 3](https://github.com/daemyung/learn-opengl-es/assets/43023361/e8e507d0-1fbe-4cec-b315-8a073c4cdc37)
+
 
 *n 정점을 변환하는 데 사용될 행렬의 수입니다.*
 
@@ -728,7 +734,8 @@ primitiveMode specifies the output type of the primitives
 
  `glBeginTransformFeedback`과 `glEndTransformFeedback` 사이에 발생하는 모든 그리기 호출은 정점 출력을 변환 피드백 버퍼에 캡처합니다. 표 8-1은 transform feedback primitive mode 에 해당하는 허용된 그리기 모드를 나타냅니다.
 
-![Untitled](8%E1%84%8C%E1%85%A1%E1%86%BC%20Vertex%20Shaders%207ab06ffa90774c82b6d45683b58d8627/Untitled%204.png)
+![Untitled 4](https://github.com/daemyung/learn-opengl-es/assets/43023361/a1a26988-0eb5-4f2b-95b6-17aef425fb7a)
+
 
  `GL_TRANSFORM_FEEDBACK_PRIMITIVES_WRITTEN`으로 `glBeginQuery` 및 `glEndQuery`를 설정한 후 `glGetQueryObjectuiv`를 사용하여 변환 버퍼 개체에 성공적으로 작성된 기본 요소 수를 검색할 수 있습니다. 예를 들어, 포인트 세트를 렌더링하고 작성된 포인트 수를 쿼리하기 위한 변환 피드백 모드를 시작하고 종료하려면 코드는 다음과 같습니다.
 
