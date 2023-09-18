@@ -101,7 +101,7 @@ ivec2 vOffset;          // 정수 기반 2-튜플 벡터
 
   - 인자가 들어오면 열(column)부터 채운다
     
-    ![Untitled 1](https://github.com/daemyung/learn-opengl-es/assets/43023361/01477198-2a2b-4fab-8fcd-b193709a29c0)
+      ![Untitled 1](https://github.com/daemyung/learn-opengl-es/assets/43023361/01477198-2a2b-4fab-8fcd-b193709a29c0)
 
 
 ## 벡터와 행렬 컴포넌트
